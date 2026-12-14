@@ -1,2 +1,21 @@
 # lawyer-workflow-tools
-Open-source tools and templates for legal practice workflows
+
+Open-source tools and templates for legal practice workflows.
+
+## 项目介绍
+
+这是福州律师的法律实务工作流工具与模板开源项目，旨在分享法律实务中可复用的工作流方法与模板，提高文书起草、案件梳理与案例研究的效率。
+
+## 内容
+
+- 文书模板：常用法律文书的结构化模板与起草清单
+- 案例分析框架：案件事实梳理、争议焦点归纳与裁判规则提炼的分析框架
+- 工作流工具：法律实务流程整理与效率工具
+
+## 说明
+
+本项目仅包含公开的工具与模板，不包含任何私人信息或客户信息。模板内容仅供学习与参考，使用时应结合具体案情与现行法律法规独立判断。
+
+## License
+
+MIT
